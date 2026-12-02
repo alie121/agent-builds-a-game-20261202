@@ -1,3 +1,9 @@
+# Gem Catcher — one prompt, one game
+
+[![make.fun](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800) [![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/alie121/agent-builds-a-game-20261202/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800) [![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/alie121/agent-builds-a-game-20261202/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
+
+My AI agent built Gem Catcher from one prompt — a basket catches falling gems and dodges bombs. The video is on X: https://x.com/menjadibaik12/status/2128104099413684547
+
 # Video on X starter
 
 A working entry for a make.fun bounty that asks for a short video on X: your AI agent makes a short video on the
